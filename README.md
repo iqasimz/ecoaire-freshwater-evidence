@@ -1,6 +1,6 @@
 # Enemy release in freshwater fish
 
-**GitHub Pages:** [Open the app](https://iqasimz.github.io/ecoaire-freshwater-evidence/) (deployment pending)
+**GitHub Pages:** [Open the app](https://iqasimz.github.io/ecoaire-freshwater-evidence/)
 
 This is my EcoAIRE screening project (TIB, Ref. 44/2026). It compares how three freshwater studies tested the enemy release hypothesis. Read across a study to see what it measured, or down an outcome to see how the studies compare. Open a finding to read the details and go to the relevant page, table, or figure.
 
