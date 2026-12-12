@@ -22,6 +22,8 @@ Finding fewer of the original parasite species, finding fewer parasites per fish
 
 The [Hi Knowledge invasion biology network](https://v2020.hi-knowledge.org/invasion-biology/) and its [Enemy Release workbook](https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Enemy_release.xlsx) identify the hypothesis and the relevant tests. The original papers are the source for what each study did and found. [Methods](METHODS.md) explains the selection and comparison. [evidence.js](evidence.js) contains the extracted findings, source locators, and separate workbook annotations used by the app. No separate dataset is needed.
 
+[How I chose the hypothesis and studies](SELECTION.md) records the candidates I considered and why I kept Enemy Release.
+
 ## Publications
 
 - Sheath, D. J., Williams, C. F., Reading, A. J., & Britton, J. R. (2015). Parasites of non-native freshwater fishes introduced into England and Wales suggest enemy release and parasite acquisition. *Biological Invasions, 17*, 2235–2246. [Full text](https://eprints.bournemouth.ac.uk/22885/1/BIOL%20INV.10.1007_s10530-015-0857-8.pdf) · DOI: `10.1007/s10530-015-0857-8`.
