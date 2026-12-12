@@ -10,9 +10,9 @@ Finding fewer of the original parasite species, finding fewer parasites per fish
 
 ## Screenshots
 
-**Compare findings.** The table shows what each study measured. The highlighted Pettersen result expands to show which fish were included, the counts in native and introduced populations, and a link to Table 4 in the paper.
+**Study findings.** Compare parasite species, infection and abundance, and fish condition across the three studies. In the live app, select a finding to open its details and the source page, table, or figure.
 
-![Comparison table with the Pettersen abundance result expanded and its source link visible](screenshots/comparison-expanded.png)
+![Study findings table showing the outcomes for Sheath, Pettersen, and Lacerda](screenshots/study-findings.png)
 
 **Compare study details.** Read across a row to compare each study’s hypothesis, how it was tested, its context, and what the evidence supports. The live table also has separate rows for evidence limits and Hi Knowledge workbook annotations.
 
