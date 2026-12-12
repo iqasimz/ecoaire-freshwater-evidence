@@ -10,7 +10,11 @@ Finding fewer of the original parasite species, finding fewer parasites per fish
 
 ## Screenshots
 
+**Compare findings.** The table shows what each study measured. Here, Pettersen’s abundance result is expanded to show which fish were included, the counts in native and introduced populations, and a link to Table 4 in the paper.
+
 ![Comparison table with the Pettersen abundance result expanded and its source link visible](screenshots/comparison.png)
+
+**See how a study tested the hypothesis.** Lacerda’s study details explain how body condition was measured, what the evidence supports, and what the study cannot establish. Hi Knowledge’s workbook annotations are listed separately.
 
 ![Lacerda study details showing the hypothesis, method, context, evidence, and separate workbook annotations](screenshots/study-details.png)
 
