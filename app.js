@@ -66,34 +66,50 @@
     return table;
   }
 
-  function studyDetails(study) {
-    const details = element("details", "", "study-record");
-    const fields = element("dl");
+  function studyDetailsTable() {
     const rows = [
-      ["Hypothesis", study.hypothesis],
-      ["Operationalization", study.method],
-      ["Context", study.context],
-      ["Evidence", study.evidenceTakeaway],
-      ["Evidence limits", study.evidenceLimit]
+      ["Hypothesis", "hypothesis"],
+      ["Operationalization", "method"],
+      ["Context", "context"],
+      ["Evidence", "evidenceTakeaway"],
+      ["Evidence limits", "evidenceLimit"],
+      ["Workbook annotation", "workbook"]
     ];
 
-    for (const [label, value] of rows) {
-      fields.append(element("dt", label), element("dd", value));
+    const table = element("table", "", "evidence-table study-details-table");
+    table.setAttribute("aria-labelledby", "study-title");
+    const head = element("thead");
+    const headings = element("tr");
+    headings.append(tableHeader("Field", "col"));
+    for (const study of studies) {
+      const heading = tableHeader(study.name, "col");
+      heading.append(element("span", study.caption, "study-location"));
+      headings.append(heading);
+    }
+    head.append(headings);
+
+    const body = element("tbody");
+    for (const [label, key] of rows) {
+      const row = element("tr");
+      row.append(tableHeader(label, "row"));
+      for (const study of studies) {
+        const cell = element("td");
+        const value = study[key];
+        if (Array.isArray(value)) cell.append(...value.map(note => element("p", note)));
+        else cell.textContent = value;
+        row.append(cell);
+      }
+      body.append(row);
     }
 
-    const workbook = element("dd");
-    for (const note of study.workbook) workbook.append(element("p", note));
-    fields.append(element("dt", "Workbook annotation"), workbook);
-    const summary = element("summary", study.name);
-    summary.append(element("span", study.caption, "record-caption"));
-    details.append(summary, fields);
-    return details;
+    table.append(head, body);
+    return table;
   }
 
   const wideTable = comparisonTable(outcomes, "Findings by study and outcome", false);
   const outcomeTables = outcomes.map(outcome => comparisonTable([outcome], outcome.label, true));
   document.getElementById("comparison-wide").append(wideTable);
   document.getElementById("comparison-narrow").append(...outcomeTables);
-  document.getElementById("study-notes").append(...studies.map(studyDetails));
+  document.getElementById("study-notes").append(studyDetailsTable());
   document.getElementById("comparison-fallback").hidden = true;
 })();

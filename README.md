@@ -2,7 +2,7 @@
 
 **GitHub Pages:** [Open the app](https://iqasimz.github.io/ecoaire-freshwater-evidence/)
 
-This is my EcoAIRE screening project (TIB, Ref. 44/2026). It compares how three freshwater studies tested the enemy release hypothesis. Read across a study to see what it measured, or down an outcome to see how the studies compare. Open a finding to read the details and go to the relevant page, table, or figure.
+This is my EcoAIRE screening project (TIB, Ref. 44/2026). It compares how three freshwater studies tested the enemy release hypothesis. Read across a study to see what it measured, or down an outcome to see how the studies compare. Open a finding to go to its source. In Study details, read across a row to compare how the studies framed and tested the hypothesis.
 
 ## What the comparison shows
 
@@ -10,13 +10,13 @@ Finding fewer of the original parasite species, finding fewer parasites per fish
 
 ## Screenshots
 
-**Compare findings.** The table shows what each study measured. Here, Pettersen’s abundance result is expanded to show which fish were included, the counts in native and introduced populations, and a link to Table 4 in the paper.
+**Compare findings.** The table shows what each study measured. The highlighted Pettersen result expands to show which fish were included, the counts in native and introduced populations, and a link to Table 4 in the paper.
 
 ![Comparison table with the Pettersen abundance result expanded and its source link visible](screenshots/comparison.png)
 
-**See how a study tested the hypothesis.** Lacerda’s study details explain how body condition was measured, what the evidence supports, and what the study cannot establish. Hi Knowledge’s workbook annotations are listed separately.
+**Compare study details.** Read across a row to compare each study’s hypothesis, how it was tested, its context, and what the evidence supports. The live table also has separate rows for evidence limits and Hi Knowledge workbook annotations.
 
-![Lacerda study details showing the hypothesis, method, context, evidence, and separate workbook annotations](screenshots/study-details.png)
+![Study details table comparing the three studies side by side](screenshots/study-details.png)
 
 ## Methods and evidence
 

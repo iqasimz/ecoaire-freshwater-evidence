@@ -6,6 +6,7 @@
   --strong-line: #a4a8ae;
   --link: #164a82;
   --surface: #f5f6f7;
+  --expanded: #eef5fc;
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
   color: var(--text);
   background: #fff;
@@ -49,23 +50,21 @@ a:hover { text-decoration-thickness: .14em; }
 .outcome-table + .outcome-table { margin-top: 1.4rem; }
 .outcome-table thead th { padding: 0; background: none; }
 .finding + .finding { border-top: 1px solid var(--line); }
+.finding[open] { background: var(--expanded); }
 summary { cursor: pointer; min-block-size: 44px; padding: .55rem .125rem; }
 summary::marker { color: var(--quiet); font-size: .8em; }
-summary:hover { background: var(--surface); }
+.finding:not([open]) > summary:hover { background: var(--surface); }
 .finding[data-kind="not-measured"] > summary { color: var(--quiet); }
 .finding-body { padding: .125rem .125rem .5rem; }
 .finding-source { display: inline-flex; min-block-size: 44px; align-items: center; font-size: .875rem; }
 
 .interpretation { max-width: 76ch; margin-block: 1rem 1.75rem; color: var(--quiet); }
-.study-section, .sources { max-width: 76ch; margin-block: 1.5rem; }
-.study-record { border-top: 1px solid var(--line); }
-.study-record:last-child { border-bottom: 1px solid var(--line); }
-.study-record > summary { font-weight: 650; }
-.record-caption { display: block; margin-left: .95rem; color: var(--quiet); font-size: .875rem; font-weight: 400; }
-.study-record dl { margin: 0 0 .85rem .95rem; }
-.study-record dt { margin-top: .6rem; font-weight: 650; }
-.study-record dd { margin: 0; }
-.study-record dd p + p { margin-top: .25rem; }
+.study-section, .sources { margin-block: 1.5rem; }
+.study-table-scroll { overflow-x: auto; }
+.study-details-table { min-width: 44rem; }
+.study-details-table th, .study-details-table td { padding-block: .7rem; }
+.study-details-table td p + p { margin-top: .35rem; }
+.sources { max-width: 76ch; }
 .sources ul { padding-inline-start: 1.15rem; margin: 0; }
 .sources li + li { margin-top: .45rem; }
 footer { border-top: 1px solid var(--line); padding-top: .85rem; color: var(--quiet); font-size: .875rem; }
@@ -77,3 +76,4 @@ footer { border-top: 1px solid var(--line); padding-top: .85rem; color: var(--qu
   .evidence-table thead th:first-child { width: 20%; }
   .evidence-table th, .evidence-table td { padding-inline: .75rem; }
 }
+.study-details-table thead th:first-child { width: 17%; }
