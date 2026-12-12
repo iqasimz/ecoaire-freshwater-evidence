@@ -2,7 +2,9 @@
 
 **GitHub Pages:** [Open the app](https://iqasimz.github.io/ecoaire-freshwater-evidence/)
 
-This is my EcoAIRE screening project (TIB, Ref. 44/2026). It compares how three freshwater studies tested the enemy release hypothesis. Read across a study to see what it measured, or down an outcome to see how the studies compare. Open a finding to go to its source. In Study details, read across a row to compare how the studies framed and tested the hypothesis.
+Muhammad Qasim Hussain — EcoAIRE screening project (TIB, Ref. 44/2026).
+
+This project compares how three freshwater studies tested the enemy release hypothesis. Read across a study to see what it measured, or down an outcome to see how the studies compare. Open a finding to go to its source. In Study details, read across a row to compare how the studies framed and tested the hypothesis.
 
 ## What the comparison shows
 
